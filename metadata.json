@@ -1,0 +1,8 @@
+{
+  "name": "The Life of Kai Cenat — Expanded Edition",
+  "description": "Over 50,000-word expanded biography of Kailen Carlo Cenat III by Walusimbi Leon, complete with marketing cover, YouTube audiobook parts, Kokoro TTS scripts, and GitHub Actions video pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
